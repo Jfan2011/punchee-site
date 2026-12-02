@@ -51,6 +51,6 @@ footer{color:var(--muted);font-size:14px;padding:30px 20px;text-align:center}
 .pc .edit label{display:flex;align-items:center;gap:6px}
 .pc .edit select{font:inherit;color:#3F342E;background:#fff;border:1px solid #D9CBBB;border-radius:8px;padding:3px 6px}
 .pc .edit button{font:inherit;font-size:16px;line-height:1;width:26px;height:26px;border-radius:50%;border:1px solid #A88B7A;background:#fff;color:#3F342E;cursor:pointer}
-.pc .edit .n{min-width:24px;text-align:center;font-weight:600;color:#3F342E}
+.pc .edit input.n{font:inherit;font-weight:600;color:#3F342E;background:#fff;border:1px solid #D9CBBB;border-radius:8px;padding:3px 6px;width:58px;text-align:center}
 @media (prefers-color-scheme:dark){.pc .edit{background:#FFFCF6}}
 @media print{.pc [contenteditable]:empty::before{content:"";min-width:70%}.pc [contenteditable]{box-shadow:none}}
